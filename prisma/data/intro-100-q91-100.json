@@ -1,0 +1,119 @@
+[
+  {
+    "id": "Q91",
+    "kategori": "Matris",
+    "etiketler": ["ortak değerler", "hayat tarzı uyumu"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Partnerinizle uyumunuzu aşağıdaki alanlarda puanlayın (1: Hiç uyumlu değil – 5: Çok uyumlu)",
+    "matris": ["Gelecek hedefleri", "İnanç/değerler", "Aile ilişkileri", "Günlük yaşam alışkanlıkları"]
+  },
+  {
+    "id": "Q92",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["kriz yönetimi", "yardımlaşma"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Bir sağlık sorununda partnerinizin desteği sınırlı kaldı. Tepkiniz ne olur?",
+    "cevaplar": [
+      {"secenek": "Üzerinde durmam, herkesin kapasitesi farklıdır.", "puan": 1},
+      {"secenek": "Beklentimi kibarca ifade ederim.", "puan": 2},
+      {"secenek": "Bu konuyu ciddi şekilde konuşuruz.", "puan": 3},
+      {"secenek": "Bunu ilişkinin bitiş sinyali olarak görürüm.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q93",
+    "kategori": "Çoktan Seçmeli Tek Cevap",
+    "etiketler": ["ilişki önceliği"],
+    "puanlama": "nominal",
+    "soru": "Partnerinizin öncelik sıralamasında nerede olduğunuzu hissediyorsunuz?",
+    "cevaplar": [
+      "En üstte",
+      "Ailesi/çocuklarından sonra",
+      "İşinden sonra",
+      "Arkadaşlarından sonra",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q94",
+    "kategori": "Likert Scale 1–7",
+    "etiketler": ["iletişim", "empati"],
+    "puanlama": {"min": 1, "max": 7},
+    "soru": "Partnerinizin sizi gerçekten anladığını hissetme seviyeniz (1: Hiç anlamıyor – 7: Tamamen anlıyor)"
+  },
+  {
+    "id": "Q95",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["sadakat", "sosyal ortam"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz eski sevgilisiyle bir kafede tesadüfen oturmuş. Fotoğrafını gördünüz. Tepkiniz?",
+    "cevaplar": [
+      {"secenek": "Normal karşılarım.", "puan": 1},
+      {"secenek": "Durumu sorar, açıklamasını dinlerim.", "puan": 2},
+      {"secenek": "Rahatsızlığımı net dile getiririm.", "puan": 3},
+      {"secenek": "Bunu ciddi bir ihanet olarak görürüm.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q96",
+    "kategori": "Matris",
+    "etiketler": ["kriz çözümü", "problem yönetimi"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Aşağıdaki konularda partnerinizin kriz yönetimi becerilerini puanlayın (1: Çok zayıf – 5: Çok güçlü)",
+    "matris": ["Tartışmaları yatıştırma", "Çözüm önerme", "Ortak karar alma", "Sakin kalma"]
+  },
+  {
+    "id": "Q97",
+    "kategori": "Çoktan Seçmeli Çoklu Cevap",
+    "etiketler": ["bağ güçlendirme", "ilişki ritüelleri"],
+    "puanlama": "nominal",
+    "soru": "İlişkinizi güçlendiren ortak aktiviteler hangileri? (Birden fazla seçebilirsiniz)",
+    "cevaplar": [
+      "Beraber yemek yapmak",
+      "Seyahat etmek",
+      "Hobiler paylaşmak",
+      "Günlük sohbetler",
+      "Romantik jestler",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q98",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["gelecek planı", "çocuk kararı"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz çocuk sahibi olmak istiyor ama siz istemiyorsunuz. İlk adımınız?",
+    "cevaplar": [
+      {"secenek": "Kabul ederim, fikir değiştirebilirim.", "puan": 1},
+      {"secenek": "Artı-eksi konuşuruz.", "puan": 2},
+      {"secenek": "Kesin fikrimi korurum.", "puan": 3},
+      {"secenek": "Bu ayrılık sebebi olur.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q99",
+    "kategori": "Likert Scale 1–5",
+    "etiketler": ["uyum", "fiziksel temas"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Partnerinizle fiziksel yakınlık (sarılma, dokunma) düzeyiniz (1: Çok düşük – 5: Çok yüksek)"
+  },
+  {
+    "id": "Q100",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["sürpriz", "beklenti", "hayal kırıklığı"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz doğum gününüzde plan yapmadı. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Hiç sorun etmem.", "puan": 1},
+      {"secenek": "Kibarca hatırlatırım.", "puan": 2},
+      {"secenek": "Üzüldüğümü söylerim.", "puan": 3},
+      {"secenek": "Bunu önemsemediğinin göstergesi sayarım.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  }
+]
+
+

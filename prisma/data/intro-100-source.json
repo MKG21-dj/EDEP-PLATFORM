@@ -1,0 +1,1138 @@
+[
+  {
+    "id": "Q1",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["güven", "ihmal", "duygu tepkisi"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partnerinizin önemli bir gününüzü unuttuğunu fark ettiniz. Tepkiniz ne olur?",
+    "cevaplar": [
+      {"secenek": "Hiçbir şey söylemem, kendi içimde kırılırım.", "puan": 1},
+      {"secenek": "Hafifçe hatırlatırım, sorun etmem.", "puan": 2},
+      {"secenek": "Kırıldığımı açıkça söylerim.", "puan": 3},
+      {"secenek": "Tartışma çıkarırım.", "puan": 5},
+      {"secenek": "Hiçbiri / Farklı tepki", "puan": null}
+    ],
+    "not": "Gerçek olay kurgusu, duygusal hassasiyet ölçümü."
+  },
+  {
+    "id": "Q2",
+    "kategori": "Likert Scale 1–5",
+    "etiketler": ["iletişim", "anlaşılma"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Partnerinizin sizi anlama düzeyini nasıl değerlendirirsiniz? (1: Hiç anlamıyor – 5: Çok iyi anlıyor)"
+  },
+  {
+    "id": "Q3",
+    "kategori": "Çoktan Seçmeli Tek Cevap",
+    "etiketler": ["değerler", "öncelik"],
+    "puanlama": "nominal",
+    "soru": "Bir ilişkide sizin için en önemli değer hangisi?",
+    "cevaplar": [
+      "Sadakat",
+      "Güven",
+      "Tutku",
+      "Saygı"
+    ]
+  },
+  {
+    "id": "Q4",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["kriz yönetimi", "sadakat"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partnerinizin eski sevgilisiyle yalnız görüştüğünü öğrendiniz. Tepkiniz?",
+    "cevaplar": [
+      {"secenek": "Umursamam.", "puan": 1},
+      {"secenek": "Hafifçe sorarım.", "puan": 2},
+      {"secenek": "Açıkça konuşurum.", "puan": 3},
+      {"secenek": "Büyük tartışma çıkarırım.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q5",
+    "kategori": "Çoktan Seçmeli Çoklu Cevap",
+    "etiketler": ["iletişim yöntemleri"],
+    "puanlama": "nominal",
+    "soru": "Sorun yaşadığınızda hangi yöntemleri kullanırsınız?",
+    "cevaplar": [
+      "Yüz yüze konuşmak",
+      "Mesajlaşmak",
+      "Ara vermek",
+      "Araya başkasını sokmak",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q6",
+    "kategori": "Likert Scale 1–7",
+    "etiketler": ["güven"],
+    "puanlama": {"min": 1, "max": 7},
+    "soru": "Partnerinize ne kadar güveniyorsunuz? (1: Hiç güvenmiyorum – 7: Tam güven)"
+  },
+  {
+    "id": "Q7",
+    "kategori": "Matris",
+    "etiketler": ["empati", "sabır", "güvenilirlik", "romantizm"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Aşağıdaki konularda partnerinizi puanlayın (1–5):",
+    "matris": ["Empati", "Sabır", "Güvenilirlik", "Romantizm"]
+  },
+  {
+    "id": "Q8",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["destek", "kriz anı"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Zor bir gününüzde partneriniz başka planlarını iptal etmedi. Tepkiniz?",
+    "cevaplar": [
+      {"secenek": "Sorun etmem.", "puan": 1},
+      {"secenek": "Hafifçe kırılırım.", "puan": 2},
+      {"secenek": "Açıkça söylerim.", "puan": 3},
+      {"secenek": "Büyük sorun çıkarırım.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q9",
+    "kategori": "Çoktan Seçmeli Tek Cevap",
+    "etiketler": ["problem çözme stili"],
+    "soru": "Sorunları çözmede hangisi size en uygun?",
+    "cevaplar": [
+      "Hemen konuşmak",
+      "Bir süre beklemek",
+      "Yazılı olarak iletmek",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q10",
+    "kategori": "Likert Scale 1–5",
+    "etiketler": ["uyum", "hedefler"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Partnerinizle gelecek hedefleriniz ne kadar uyumlu? (1: Hiç uyumlu değil – 5: Tam uyumlu)"
+  }
+,
+  {
+    "id": "Q11",
+    "kategori": "Matris",
+    "etiketler": ["maddi hedefler", "çocuk sahibi olma isteği", "tatil tercihleri", "sosyal çevre uyumu"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Aşağıdaki konularda partnerinizle uyumunuzu puanlayın (1–5):",
+    "matris": ["Maddi hedefler", "Çocuk sahibi olma isteği", "Tatil tercihleri", "Sosyal çevre uyumu"]
+  },
+  {
+    "id": "Q12",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["sadakat", "kıskançlık"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partnerinizin sosyal medyada eski sevgilisiyle samimi yorumlaştığını gördünüz. Tepkiniz ne olur?",
+    "cevaplar": [
+      {"secenek": "Umursamam.", "puan": 1},
+      {"secenek": "Kibarca sorarım.", "puan": 2},
+      {"secenek": "Açıkça konuşurum.", "puan": 3},
+      {"secenek": "Tartışma çıkarırım.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q13",
+    "kategori": "Çoktan Seçmeli Çoklu Cevap",
+    "etiketler": ["romantizm", "ilişkiyi canlandırma"],
+    "puanlama": "nominal",
+    "soru": "İlişkinizi canlandırmak için partnerinizden en çok hangilerini beklersiniz? (Birden fazla seçebilirsiniz)",
+    "cevaplar": [
+      "Sürprizler yapması",
+      "Sık sık iltifat etmesi",
+      "Daha fazla vakit ayırması",
+      "Ortak hobiler edinmesi",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q14",
+    "kategori": "Likert Scale 1–7",
+    "etiketler": ["iletişim sıklığı"],
+    "puanlama": {"min": 1, "max": 7},
+    "soru": "Partnerinizle günlük iletişim sıklığınızı nasıl değerlendirirsiniz? (1: Çok az – 7: Çok sık)"
+  },
+  {
+    "id": "Q15",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["destek", "kriz anı"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Ailenizle ilgili ciddi bir sorun yaşadığınızda partnerinizin tepkisi ne olur?",
+    "cevaplar": [
+      {"secenek": "Konuyu önemsemez.", "puan": 1},
+      {"secenek": "Dinler ama aktif destek vermez.", "puan": 2},
+      {"secenek": "Aktif destek verir.", "puan": 3},
+      {"secenek": "Sorunu çözmek için inisiyatif alır.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  }
+  ,
+  {
+    "id": "Q16",
+    "kategori": "Matris",
+    "etiketler": ["empati", "sabır", "güvenilirlik", "romantizm"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Aşağıdaki konularda partnerinizi 1–5 arasında puanlayın: (1: Çok zayıf – 5: Çok güçlü)",
+    "matris": ["Empati", "Sabır", "Güvenilirlik", "Romantizm"]
+  },
+  {
+    "id": "Q17",
+    "kategori": "Ranking",
+    "etiketler": ["çözüm alanları"],
+    "puanlama": "nominal",
+    "soru": "Evliliğinizde çözüm bulmak istediğiniz konuları sıralayın",
+    "cevaplar": ["Tartışma biçimi", "İlgisizlik", "Cinsellik", "Maddi sorunlar", "Ortak zaman geçirme"]
+  },
+  {
+    "id": "Q18",
+    "kategori": "Open Text",
+    "etiketler": ["içgörü"],
+    "puanlama": "free",
+    "soru": "Evliliğinizle ilgili 'keşke...' ile başlayan bir cümle kurun."
+  },
+  {
+    "id": "Q19",
+    "kategori": "Slider (1–10)",
+    "etiketler": ["öfke sıklığı"],
+    "puanlama": {"min": 1, "max": 10},
+    "soru": "Eşinize karşı öfke duyma sıklığınız nedir?"
+  },
+  {
+    "id": "Q20",
+    "kategori": "Çoktan Seçmeli Tek Cevap",
+    "etiketler": ["çatışma sonrası"],
+    "puanlama": "nominal",
+    "soru": "Tartışmalardan sonra genellikle kim ilk adımı atar?",
+    "cevaplar": ["Ben", "Eşim", "Kimse", "Duruma göre değişir"]
+  },
+  {
+    "id": "Q21",
+    "kategori": "Matris",
+    "etiketler": ["problem çözme", "esneklik", "sorumluluk", "duygusal destek"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Aşağıdaki konularda partnerinizi 1–5 arasında puanlayın: (1: Çok zayıf – 5: Çok güçlü)",
+    "matris": ["Problem çözme becerisi", "Esnek olabilme", "Sorumluluk alma", "Duygusal destek sağlama"]
+  },
+  {
+    "id": "Q22",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["empati", "duygusal destek"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partnerinizin çok sevdiği bir şey beklenmedik şekilde iptal oldu. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Hiçbir şey yapmam.", "puan": 1},
+      {"secenek": "Kısa bir teselli veririm.", "puan": 2},
+      {"secenek": "Onu mutlu edecek başka bir şey ayarlarım.", "puan": 3},
+      {"secenek": "Kendimi tamamen duruma adayarak moral veririm.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q23",
+    "kategori": "Çoktan Seçmeli Tek Cevap",
+    "etiketler": ["değerler", "ahlaki uyum"],
+    "puanlama": "nominal",
+    "soru": "Partnerinizle en çok hangi değer üzerinde anlaşmazlık yaşıyorsunuz?",
+    "cevaplar": [
+      "Maddi konular",
+      "Aile ilişkileri",
+      "Kariyer hedefleri",
+      "Sosyal yaşam",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q24",
+    "kategori": "Likert Scale 1–7",
+    "etiketler": ["romantizm", "ilişki tatmini"],
+    "puanlama": {"min": 1, "max": 7},
+    "soru": "İlişkinizde romantizmin seviyesini nasıl değerlendirirsiniz? (1: Yok denecek kadar az – 7: Çok yüksek)"
+  },
+  {
+    "id": "Q25",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["sadakat", "iletişim"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz size, eski sevgilisiyle tesadüfen buluştuğunu ve sohbet ettiğini söylüyor. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Normal karşılarım.", "puan": 1},
+      {"secenek": "Nazikçe sorular sorarım.", "puan": 2},
+      {"secenek": "Rahatsızlığımı belli ederim.", "puan": 3},
+      {"secenek": "Kesinlikle kabul etmem.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q26",
+    "kategori": "Matris",
+    "etiketler": ["iletişim", "sabır", "saygı", "güven"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Aşağıdaki konularda ilişkinizin genel durumunu puanlayın (1: Çok kötü – 5: Mükemmel)",
+    "matris": ["İletişim", "Sabır", "Karşılıklı saygı", "Güven"]
+  },
+  {
+    "id": "Q27",
+    "kategori": "Çoktan Seçmeli Çoklu Cevap",
+    "etiketler": ["ilişki geliştirme"],
+    "puanlama": "nominal",
+    "soru": "Partnerinizle ilişkinizi geliştirmek için hangi alanlara öncelik verirdiniz? (Birden fazla seçebilirsiniz)",
+    "cevaplar": [
+      "İletişim",
+      "Maddi konular",
+      "Romantizm",
+      "Aile ilişkileri",
+      "Ortak hobiler",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q28",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["karar alma", "eşitlik"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Önemli bir taşınma kararı almanız gerekiyor ve partneriniz sizin fikrinizi almadan taşınmaya karar veriyor. Tepkiniz ne olur?",
+    "cevaplar": [
+      {"secenek": "Kabul ederim.", "puan": 1},
+      {"secenek": "Kibarca fikrimi belirtirim.", "puan": 2},
+      {"secenek": "Karara itiraz ederim.", "puan": 3},
+      {"secenek": "Kesinlikle kabul etmem.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q29",
+    "kategori": "Likert Scale 1–5",
+    "etiketler": ["duygusal yakınlık"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Partnerinizle duygusal yakınlığınızı nasıl değerlendirirsiniz? (1: Hiç yakın değiliz – 5: Çok yakınız)"
+  },
+  {
+    "id": "Q30",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["zaman yönetimi", "öncelik"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz önemli bir etkinliğinize gelmek yerine arkadaşlarıyla dışarı çıkmayı tercih etti. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Normal karşılarım.", "puan": 1},
+      {"secenek": "Nazikçe hayal kırıklığımı belirtirim.", "puan": 2},
+      {"secenek": "Açıkça konuşurum.", "puan": 3},
+      {"secenek": "Büyük bir tartışma çıkarırım.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  }
+  ,
+  {
+    "id": "Q31",
+    "kategori": "Matris",
+    "etiketler": ["gelecek planları", "ortak hedefler", "uyum"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Aşağıdaki konularda partnerinizle uyumunuzu puanlayın (1: Hiç uyumlu değiliz – 5: Tam uyumlu)",
+    "matris": ["Maddi hedefler", "Çocuk sahibi olma isteği", "Tatil tercihleri", "Sosyal çevre uyumu"]
+  },
+  {
+    "id": "Q32",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["güven", "sadakat"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz, sizin bilginiz dışında karşı cins bir iş arkadaşına özel bir hediye alıyor. Tepkiniz ne olur?",
+    "cevaplar": [
+      {"secenek": "Önemsemem.", "puan": 1},
+      {"secenek": "Nazikçe sorarım.", "puan": 2},
+      {"secenek": "Rahatsızlığımı dile getiririm.", "puan": 3},
+      {"secenek": "Kesinlikle kabul etmem.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q33",
+    "kategori": "Çoktan Seçmeli Tek Cevap",
+    "etiketler": ["çatışma çözümü"],
+    "puanlama": "nominal",
+    "soru": "Tartışmalarınız genellikle nasıl sonlanır?",
+    "cevaplar": [
+      "Ben geri adım atarım",
+      "Partnerim geri adım atar",
+      "Orta noktada buluşuruz",
+      "Konu kapanmaz, sürer",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q34",
+    "kategori": "Likert Scale 1–7",
+    "etiketler": ["güven", "ilişki sağlığı"],
+    "puanlama": {"min": 1, "max": 7},
+    "soru": "Partnerinize olan güven seviyenizi değerlendirin (1: Hiç güvenmiyorum – 7: Tam güveniyorum)"
+  },
+  {
+    "id": "Q35",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["destek", "empati"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz işinde büyük bir hata yapıyor ve morali çok bozuk. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Konuyu açmam.", "puan": 1},
+      {"secenek": "Kısa bir teselli veririm.", "puan": 2},
+      {"secenek": "Açıkça destek olurum.", "puan": 3},
+      {"secenek": "Onu motive edecek özel bir şey yaparım.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q36",
+    "kategori": "Matris",
+    "etiketler": ["iletişim tarzı", "sorun çözme"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Aşağıdaki iletişim alanlarında partnerinizi 1–5 arasında puanlayın (1: Çok zayıf – 5: Çok güçlü)",
+    "matris": ["Dinleme becerisi", "Kendini ifade etme", "Sakin kalabilme", "Ortak çözüm üretme"]
+  },
+  {
+    "id": "Q37",
+    "kategori": "Çoktan Seçmeli Çoklu Cevap",
+    "etiketler": ["ortak zaman", "aktivite tercihleri"],
+    "puanlama": "nominal",
+    "soru": "Birlikte vakit geçirirken en çok hangi aktiviteleri tercih edersiniz? (Birden fazla seçebilirsiniz)",
+    "cevaplar": [
+      "Film/dizi izlemek",
+      "Dışarıda yemek",
+      "Seyahat",
+      "Spor yapmak",
+      "Evde sohbet",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q38",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["öncelikler", "zaman yönetimi"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz, sizin için önemli bir planı iptal edip kendi hobisine zaman ayırıyor. Tepkiniz ne olur?",
+    "cevaplar": [
+      {"secenek": "Kabul ederim.", "puan": 1},
+      {"secenek": "Nazikçe hayal kırıklığımı söylerim.", "puan": 2},
+      {"secenek": "Bunu sorun ederim.", "puan": 3},
+      {"secenek": "Kesinlikle kabul etmem.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q39",
+    "kategori": "Likert Scale 1–5",
+    "etiketler": ["romantizm", "jestler"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Partnerinizin size yaptığı küçük jestlerin sıklığını değerlendirin (1: Hiç yapmaz – 5: Çok sık yapar)"
+  },
+  {
+    "id": "Q40",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["aile ilişkileri", "bağımsızlık"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partnerinizin ailesi sizin hakkınızda olumsuz konuşuyor ve partneriniz size söylemiyor. Bunu öğrenince ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Üzerinde durmam.", "puan": 1},
+      {"secenek": "Nazikçe sorarım.", "puan": 2},
+      {"secenek": "Açıkça rahatsızlığımı dile getiririm.", "puan": 3},
+      {"secenek": "Bunu ciddi bir sorun haline getiririm.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  }
+  ,
+  {
+    "id": "Q41",
+    "kategori": "Matris",
+    "etiketler": ["değerler", "ilişki uyumu"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Aşağıdaki konularda partnerinizle değer uyumunuzu puanlayın (1: Hiç uyumlu değiliz – 5: Tam uyumlu)",
+    "matris": ["Sadakat", "Aile önceliği", "Kariyer hedefleri", "Dini/ahlaki değerler"]
+  },
+  {
+    "id": "Q42",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["kriz yönetimi", "iletişim"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Bir tartışma sırasında partneriniz, sesini yükseltip odadan çıkıyor. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Üzerinde durmam, sakinleşmesini beklerim.", "puan": 1},
+      {"secenek": "Ardından konuşmak için peşinden giderim.", "puan": 2},
+      {"secenek": "O an geri çağırıp konuşmak isterim.", "puan": 3},
+      {"secenek": "Bunu kabul etmem, ciddi tepki gösteririm.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q43",
+    "kategori": "Çoktan Seçmeli Tek Cevap",
+    "etiketler": ["maddi yönetim", "ortak kararlar"],
+    "puanlama": "nominal",
+    "soru": "Ortak maddi kararlarınızı genellikle kim alır?",
+    "cevaplar": [
+      "Ben",
+      "Partnerim",
+      "Birlikte",
+      "Duruma göre değişir",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q44",
+    "kategori": "Likert Scale 1–7",
+    "etiketler": ["duygusal yakınlık", "paylaşım"],
+    "puanlama": {"min": 1, "max": 7},
+    "soru": "Partnerinizle duygularınızı paylaşma rahatlığınızı değerlendirin (1: Çok zor – 7: Çok kolay)"
+  },
+  {
+    "id": "Q45",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["sadakat", "ilişki sınırları"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz, eski sevgilisiyle iş birliği yapmaya başlıyor. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Sorun etmem.", "puan": 1},
+      {"secenek": "Duruma gözlemlerimle yaklaşırım.", "puan": 2},
+      {"secenek": "Açıkça rahatsız olduğumu belirtirim.", "puan": 3},
+      {"secenek": "Bunu kabul etmem, net tavır koyarım.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q46",
+    "kategori": "Matris",
+    "etiketler": ["günlük yaşam", "ortak alışkanlıklar"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Aşağıdaki günlük yaşam konularında uyumunuzu puanlayın (1: Hiç uyum yok – 5: Tam uyum)",
+    "matris": ["Uyku düzeni", "Ev temizliği", "Yemek tercihleri", "Boş zaman aktiviteleri"]
+  },
+  {
+    "id": "Q47",
+    "kategori": "Çoktan Seçmeli Çoklu Cevap",
+    "etiketler": ["çözüm yöntemleri"],
+    "puanlama": "nominal",
+    "soru": "Tartışma sonrası barışmak için en çok hangi yolları kullanırsınız? (Birden fazla seçebilirsiniz)",
+    "cevaplar": [
+      "Konuşarak çözmek",
+      "Mesaj atmak",
+      "Zaman tanımak",
+      "Küçük jestler yapmak",
+      "Özür dilemek",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q48",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["destek", "sağlık"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz ciddi bir sağlık sorunu yaşıyor ve işini bırakmak zorunda kalıyor. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Duruma uyum sağlarım.", "puan": 1},
+      {"secenek": "Maddi olarak destek olmaya çalışırım.", "puan": 2},
+      {"secenek": "Hem maddi hem manevi destek veririm.", "puan": 3},
+      {"secenek": "Tüm planlarımızı onun ihtiyaçlarına göre değiştiririm.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q49",
+    "kategori": "Likert Scale 1–5",
+    "etiketler": ["empati", "anlayış"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Partnerinizin sizi anlama kapasitesini değerlendirin (1: Hiç anlamaz – 5: Çok iyi anlar)"
+  },
+  {
+    "id": "Q50",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["zaman yönetimi", "öncelikler"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz, sizin doğum gününüzde iş seyahatine çıkıyor. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Önemsemem.", "puan": 1},
+      {"secenek": "Kibarca üzüldüğümü söylerim.", "puan": 2},
+      {"secenek": "Bunu bir sorun olarak görürüm.", "puan": 3},
+      {"secenek": "Çok ciddi tepki gösteririm.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q51",
+    "kategori": "Matris",
+    "etiketler": ["güven", "duygusal bağ"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Aşağıdaki konularda partnerinize duyduğunuz güveni puanlayın (1: Hiç güvenmiyorum – 5: Tam güveniyorum)",
+    "matris": ["Sır saklama", "Sadakat", "Maddi konular", "Gelecek planlarına bağlılık"]
+  },
+  {
+    "id": "Q52",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["iletişim", "kriz yönetimi"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz, önemli bir konuda size danışmadan karar veriyor. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Önemsemem.", "puan": 1},
+      {"secenek": "Sonradan konuşurum.", "puan": 2},
+      {"secenek": "Rahatsızlığımı net dile getiririm.", "puan": 3},
+      {"secenek": "Bunu ciddi bir problem olarak görürüm.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q53",
+    "kategori": "Çoktan Seçmeli Tek Cevap",
+    "etiketler": ["yakınlık", "iletişim tarzı"],
+    "puanlama": "nominal",
+    "soru": "Partnerinizle en çok hangi ortamda derin sohbet edersiniz?",
+    "cevaplar": [
+      "Evde sakin bir ortamda",
+      "Yemek sırasında",
+      "Dışarıda yürürken",
+      "Seyahat sırasında",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q54",
+    "kategori": "Likert Scale 1–7",
+    "etiketler": ["maddi uyum"],
+    "puanlama": {"min": 1, "max": 7},
+    "soru": "Partnerinizle maddi konularda uyumunuzu değerlendirin (1: Hiç uyum yok – 7: Tam uyum)"
+  },
+  {
+    "id": "Q55",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["sadakat", "kıskançlık"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz, karşı cinsten bir arkadaşına çok zaman ayırıyor. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Sorun etmem.", "puan": 1},
+      {"secenek": "Durumu anlamaya çalışırım.", "puan": 2},
+      {"secenek": "Rahatsız olduğumu söylerim.", "puan": 3},
+      {"secenek": "Bunu kabul etmem, net tavır koyarım.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q56",
+    "kategori": "Matris",
+    "etiketler": ["evlilikte görev paylaşımı"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Aşağıdaki ev içi konularda görev paylaşımınızı puanlayın (1: Tamamen ben yaparım – 5: Tamamen partnerim yapar)",
+    "matris": ["Temizlik", "Yemek", "Alışveriş", "Fatura ödeme"]
+  },
+  {
+    "id": "Q57",
+    "kategori": "Çoktan Seçmeli Çoklu Cevap",
+    "etiketler": ["birlikte vakit geçirme"],
+    "puanlama": "nominal",
+    "soru": "Birlikte en çok hangi aktiviteleri yaparsınız? (Birden fazla seçebilirsiniz)",
+    "cevaplar": [
+      "Film/dizi izlemek",
+      "Yürüyüş yapmak",
+      "Yemek yapmak",
+      "Spor yapmak",
+      "Arkadaşlarla buluşmak",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q58",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["destek", "zor zamanlar"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz, işini kaybettikten sonra uzun süre yeni iş bulamıyor. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Sabırla destek olurum.", "puan": 1},
+      {"secenek": "Yeni iş aramasına yardımcı olurum.", "puan": 2},
+      {"secenek": "Hem manevi hem maddi destek veririm.", "puan": 3},
+      {"secenek": "Durumdan rahatsız olup tartışırım.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q59",
+    "kategori": "Likert Scale 1–5",
+    "etiketler": ["iletişim", "anlayış"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Partnerinizin sizi dinleme kalitesini değerlendirin (1: Hiç dinlemez – 5: Her zaman dinler)"
+  },
+  {
+    "id": "Q60",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["kriz", "aile ilişkileri"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partnerinizin ailesi size karşı saygısız davrandı. Partnerinizin tepkisi ne olur?",
+    "cevaplar": [
+      {"secenek": "Hiçbir şey yapmaz.", "puan": 1},
+      {"secenek": "Konuyu erteler, sonra konuşur.", "puan": 2},
+      {"secenek": "O an tepki gösterir.", "puan": 3},
+      {"secenek": "Net şekilde sizi savunur.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  }
+  ,
+  {
+    "id": "Q61",
+    "kategori": "Matris",
+    "etiketler": ["duygusal uyum", "ortak değerler"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Aşağıdaki alanlarda partnerinizle uyumunuzu puanlayın (1: Hiç uyum yok – 5: Tam uyum)",
+    "matris": ["Hayata bakış açısı", "Ahlaki değerler", "Hedefler", "Yaşam tarzı"]
+  },
+  {
+    "id": "Q62",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["empati", "destek"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Hastalandığınızda partnerinizin tepkisi nasıl olur?",
+    "cevaplar": [
+      {"secenek": "Fazla ilgilenmez.", "puan": 1},
+      {"secenek": "Geçmiş olsun der ama normal devam eder.", "puan": 2},
+      {"secenek": "İhtiyacınız olan desteği verir.", "puan": 3},
+      {"secenek": "Sürekli yanınızda olur ve ilgilenir.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q63",
+    "kategori": "Çoktan Seçmeli Tek Cevap",
+    "etiketler": ["karar alma"],
+    "puanlama": "nominal",
+    "soru": "Evinizde büyük kararlar nasıl alınır?",
+    "cevaplar": [
+      "Tamamen ben alırım.",
+      "Tamamen partnerim alır.",
+      "Beraber alırız.",
+      "Duruma göre değişir.",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q64",
+    "kategori": "Likert Scale 1–7",
+    "etiketler": ["tutku", "romantizm"],
+    "puanlama": {"min": 1, "max": 7},
+    "soru": "Partnerinizle aranızdaki romantizmi değerlendirin (1: Hiç yok – 7: Çok yüksek)"
+  },
+  {
+    "id": "Q65",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["güven", "iletişim"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Telefonunuzu partneriniz izniniz olmadan kurcaladı. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Önemsemem.", "puan": 1},
+      {"secenek": "Neden yaptığını sorarım.", "puan": 2},
+      {"secenek": "Beni rahatsız ettiğini söylerim.", "puan": 3},
+      {"secenek": "Güven krizine girerim.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q66",
+    "kategori": "Matris",
+    "etiketler": ["iletişim", "problem çözme"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Aşağıdaki durumlarda partnerinizle iletişim kalitenizi puanlayın (1: Çok kötü – 5: Çok iyi)",
+    "matris": ["Tartışma anında", "Mutlu anlarda", "Sorun çözme sürecinde", "Gelecek planı yaparken"]
+  },
+  {
+    "id": "Q67",
+    "kategori": "Çoktan Seçmeli Çoklu Cevap",
+    "etiketler": ["birlikte zaman", "aktivite çeşitliliği"],
+    "puanlama": "nominal",
+    "soru": "Partnerinizle birlikte yapmaktan keyif aldığınız aktiviteler hangileridir? (Birden fazla seçebilirsiniz)",
+    "cevaplar": [
+      "Spor yapmak",
+      "Sanatsal etkinliklere gitmek",
+      "Doğa yürüyüşü",
+      "Evde vakit geçirmek",
+      "Arkadaşlarla buluşmak",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q68",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["kriz", "maddi sorun"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz yüksek miktarda bir borç yaptığını saklıyor. Öğrendiğinizde ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Hiç sorun etmem.", "puan": 1},
+      {"secenek": "Nedenini öğrenmeye çalışırım.", "puan": 2},
+      {"secenek": "Durumu konuşur, çözüm ararım.", "puan": 3},
+      {"secenek": "Bunu ciddi bir güven sorunu olarak görürüm.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q69",
+    "kategori": "Likert Scale 1–5",
+    "etiketler": ["saygı", "değer verme"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Partnerinizin fikirlerinize verdiği değeri değerlendirin (1: Hiç değer vermez – 5: Çok değer verir)"
+  },
+  {
+    "id": "Q70",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["sosyal çevre", "ilişki dengesi"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz, arkadaşlarıyla sizden daha fazla zaman geçiriyor. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Sorun etmem.", "puan": 1},
+      {"secenek": "Durumu konuşurum.", "puan": 2},
+      {"secenek": "Denge kurulmasını isterim.", "puan": 3},
+      {"secenek": "Bu duruma sert tepki gösteririm.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  }
+,
+  {
+    "id": "Q71",
+    "kategori": "Matris",
+    "etiketler": ["duygusal bağ", "ilişki tatmini"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Partnerinizle ilişkinizi aşağıdaki alanlarda puanlayın (1: Çok kötü – 5: Çok iyi)",
+    "matris": ["Güven", "Tutku", "Duygusal yakınlık", "İletişim"]
+  },
+  {
+    "id": "Q72",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["sadakat", "flört"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partnerinizin iş yerinde sürekli görüştüğü biriyle fazla samimi olduğunu öğrendiniz. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Umursamam.", "puan": 1},
+      {"secenek": "Hafifçe ima ederim.", "puan": 2},
+      {"secenek": "Açıkça konuşurum.", "puan": 3},
+      {"secenek": "Kıskançlık krizine girerim.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q73",
+    "kategori": "Çoktan Seçmeli Tek Cevap",
+    "etiketler": ["gelecek planı", "ortak hedefler"],
+    "puanlama": "nominal",
+    "soru": "Gelecek planlarında partnerinizle ne kadar ortak fikirdesiniz?",
+    "cevaplar": [
+      "Tamamen aynı fikirdeyiz.",
+      "Genelde aynı fikirdeyiz.",
+      "Bazen uyuşuyoruz.",
+      "Çoğunlukla farklı düşünüyoruz.",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q74",
+    "kategori": "Likert Scale 1–7",
+    "etiketler": ["problem çözme", "iletişim"],
+    "puanlama": {"min": 1, "max": 7},
+    "soru": "Partnerinizle sorunları çözme becerinizi değerlendirin (1: Çok zayıf – 7: Çok güçlü)"
+  },
+  {
+    "id": "Q75",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["maddi destek", "ilişki dayanışması"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz işsiz kaldığında maddi yük tamamen size kalıyor. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Hiç sorun etmem, destek olurum.", "puan": 1},
+      {"secenek": "Durumu kabullenirim ama konuşuruz.", "puan": 2},
+      {"secenek": "Geçici bir çözüm ararım.", "puan": 3},
+      {"secenek": "Beni zor durumda bıraktığını düşünürüm.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q76",
+    "kategori": "Matris",
+    "etiketler": ["ortak zaman", "paylaşılan anlar"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Partnerinizle geçirdiğiniz zamanı şu açılardan puanlayın (1: Çok yetersiz – 5: Çok yeterli)",
+    "matris": ["Kaliteli vakit", "Sıklık", "Çeşitlilik", "Duygusal bağ güçlendirme"]
+  },
+  {
+    "id": "Q77",
+    "kategori": "Çoktan Seçmeli Çoklu Cevap",
+    "etiketler": ["sorun kaynağı", "ilişki stresi"],
+    "puanlama": "nominal",
+    "soru": "İlişkinizde en sık sorun yaratan konular hangileridir? (Birden fazla seçebilirsiniz)",
+    "cevaplar": [
+      "Para",
+      "Aile ilişkileri",
+      "Kıskançlık",
+      "Zaman yönetimi",
+      "Farklı ilgi alanları",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q78",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["destek", "zorluk"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Hayatınızda büyük bir kriz yaşıyorsunuz. Partnerinizin tepkisi nasıl olur?",
+    "cevaplar": [
+      {"secenek": "Kendi hayatıyla meşgul olur.", "puan": 1},
+      {"secenek": "Kısmen ilgilenir.", "puan": 2},
+      {"secenek": "Yanımda olur ama sınırlı destek verir.", "puan": 3},
+      {"secenek": "Tüm gücüyle destek olur.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q79",
+    "kategori": "Likert Scale 1–5",
+    "etiketler": ["iletişim sıklığı"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Partnerinizle günlük iletişim sıklığınız sizi tatmin ediyor mu? (1: Hiç tatmin etmiyor – 5: Çok tatmin ediyor)"
+  },
+  {
+    "id": "Q80",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["karar alma", "eşitlik"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz sizin fikrinizi almadan önemli bir karar aldı. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Önemsemem.", "puan": 1},
+      {"secenek": "Hafifçe belirtirim.", "puan": 2},
+      {"secenek": "Bunu konuşmamız gerektiğini söylerim.", "puan": 3},
+      {"secenek": "Ciddi şekilde tepki gösteririm.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  }
+  ,
+  {
+    "id": "Q81",
+    "kategori": "Matris",
+    "etiketler": ["bağ", "yakınlık", "destek", "saygı"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "İlişkinizi aşağıdaki başlıklarda puanlayın (1: Çok kötü – 5: Çok iyi)",
+    "matris": ["Duygusal yakınlık", "Birlikte gülme/pozitiflik", "Zor zamanda destek", "Karşılıklı saygı"]
+  },
+  {
+    "id": "Q82",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["mahremiyet", "iletişim", "güven"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz, ilişkinize dair özel bir konuyu arkadaş ortamında paylaştı. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Görmezden gelirim.", "puan": 1},
+      {"secenek": "Uygun bir zamanda rahatsızlığımı söylerim.", "puan": 2},
+      {"secenek": "Sınırlarımızı net konuşuruz.", "puan": 3},
+      {"secenek": "Bunu ciddi güven ihlali sayarım.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q83",
+    "kategori": "Çoktan Seçmeli Tek Cevap",
+    "etiketler": ["çatışma sonrası", "onarım hızı"],
+    "puanlama": "nominal",
+    "soru": "Tartışma sonrası barışma sürenizi en iyi hangisi açıklar?",
+    "cevaplar": [
+      "Saatler içinde barışırız",
+      "Bir-iki gün sürer",
+      "Haftayı bulur",
+      "Uzun süre konuşmayız",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q84",
+    "kategori": "Likert Scale 1–7",
+    "etiketler": ["saygı", "değer görme"],
+    "puanlama": {"min": 1, "max": 7},
+    "soru": "İlişkide kendimi değerli hissetme seviyem (1: Çok düşük – 7: Çok yüksek)"
+  },
+  {
+    "id": "Q85",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["maddi güven", "ortak karar"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Ortak hesaptan size sormadan büyük bir harcama yapıldığını öğrendiniz. Tepkiniz?",
+    "cevaplar": [
+      {"secenek": "Normal karşılarım.", "puan": 1},
+      {"secenek": "Sebebini sorarım.", "puan": 2},
+      {"secenek": "Kuralları yeniden konuşuruz.", "puan": 3},
+      {"secenek": "Ciddi kriz sayarım.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q86",
+    "kategori": "Matris",
+    "etiketler": ["stres", "davranış kalıbı"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Partnerinizin stres altındaki tutumlarını puanlayın (1: Çok zayıf – 5: Çok güçlü)",
+    "matris": ["Sakin kalabilme", "Çözüm üretme", "Suçlamadan kaçınma", "İletişimi sürdürme"]
+  },
+  {
+    "id": "Q87",
+    "kategori": "Çoktan Seçmeli Çoklu Cevap",
+    "etiketler": ["güven işaretleri"],
+    "puanlama": "nominal",
+    "soru": "Sizde güven duygusunu artıran partner davranışları hangileri? (Birden fazla seçebilirsiniz)",
+    "cevaplar": [
+      "Sözünde durması",
+      "Şeffaf olması (telefon/planlar)",
+      "Zor anda yanında olması",
+      "Duygularını açıkça paylaşması",
+      "Hatalıysa özür dilemesi",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q88",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["iletişim", "cezalandırıcı sessizlik"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz tartışma sonrası günlerce mesajlara cevap vermiyor. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Beklerim, geçmesini umarım.", "puan": 1},
+      {"secenek": "Uygun zamanda konuşma talep ederim.", "puan": 2},
+      {"secenek": "Sınır koyar ve bu davranışı kabul etmediğimi söylerim.", "puan": 3},
+      {"secenek": "İlişkiyi bitirme seçeneğini masaya koyarım.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q89",
+    "kategori": "Likert Scale 1–5",
+    "etiketler": ["pozitiflik", "bağ"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Birlikte olduğunuzda genel pozitif duygu seviyeniz (1: Çok düşük – 5: Çok yüksek)"
+  },
+  {
+    "id": "Q90",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["gelecek planı", "büyük karar", "eşitlik"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz iş teklifi nedeniyle şehir değiştirmek istiyor; siz istemiyorsunuz. İlk adımınız?",
+    "cevaplar": [
+      {"secenek": "Kabul eder, uyum sağlarım.", "puan": 1},
+      {"secenek": "Artı-eksi konuşur ortak yol ararım.", "puan": 2},
+      {"secenek": "Kendi gerekçelerimi güçlü biçimde savunurum.", "puan": 3},
+      {"secenek": "Kesin reddeder, kriz çıkarırım.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  }
+]
+  {
+    "id": "Q51",
+    "kategori": "Matris",
+    "etiketler": ["güven", "duygusal bağ"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Aşağıdaki konularda partnerinize duyduğunuz güveni puanlayın (1: Hiç güvenmiyorum – 5: Tam güveniyorum)",
+    "matris": ["Sır saklama", "Sadakat", "Maddi konular", "Gelecek planlarına bağlılık"]
+  },
+  {
+    "id": "Q52",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["iletişim", "kriz yönetimi"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz, önemli bir konuda size danışmadan karar veriyor. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Önemsemem.", "puan": 1},
+      {"secenek": "Sonradan konuşurum.", "puan": 2},
+      {"secenek": "Rahatsızlığımı net dile getiririm.", "puan": 3},
+      {"secenek": "Bunu ciddi bir problem olarak görürüm.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q53",
+    "kategori": "Çoktan Seçmeli Tek Cevap",
+    "etiketler": ["yakınlık", "iletişim tarzı"],
+    "puanlama": "nominal",
+    "soru": "Partnerinizle en çok hangi ortamda derin sohbet edersiniz?",
+    "cevaplar": [
+      "Evde sakin bir ortamda",
+      "Yemek sırasında",
+      "Dışarıda yürürken",
+      "Seyahat sırasında",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q54",
+    "kategori": "Likert Scale 1–7",
+    "etiketler": ["maddi uyum"],
+    "puanlama": {"min": 1, "max": 7},
+    "soru": "Partnerinizle maddi konularda uyumunuzu değerlendirin (1: Hiç uyum yok – 7: Tam uyum)"
+  },
+  {
+    "id": "Q55",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["sadakat", "kıskançlık"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz, karşı cinsten bir arkadaşına çok zaman ayırıyor. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Sorun etmem.", "puan": 1},
+      {"secenek": "Durumu anlamaya çalışırım.", "puan": 2},
+      {"secenek": "Rahatsız olduğumu söylerim.", "puan": 3},
+      {"secenek": "Bunu kabul etmem, net tavır koyarım.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q56",
+    "kategori": "Matris",
+    "etiketler": ["evlilikte görev paylaşımı"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Aşağıdaki ev içi konularda görev paylaşımınızı puanlayın (1: Tamamen ben yaparım – 5: Tamamen partnerim yapar)",
+    "matris": ["Temizlik", "Yemek", "Alışveriş", "Fatura ödeme"]
+  },
+  {
+    "id": "Q57",
+    "kategori": "Çoktan Seçmeli Çoklu Cevap",
+    "etiketler": ["birlikte vakit geçirme"],
+    "puanlama": "nominal",
+    "soru": "Birlikte en çok hangi aktiviteleri yaparsınız? (Birden fazla seçebilirsiniz)",
+    "cevaplar": [
+      "Film/dizi izlemek",
+      "Yürüyüş yapmak",
+      "Yemek yapmak",
+      "Spor yapmak",
+      "Arkadaşlarla buluşmak",
+      "Hiçbiri"
+    ]
+  },
+  {
+    "id": "Q58",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["destek", "zor zamanlar"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partneriniz, işini kaybettikten sonra uzun süre yeni iş bulamıyor. Ne yaparsınız?",
+    "cevaplar": [
+      {"secenek": "Sabırla destek olurum.", "puan": 1},
+      {"secenek": "Yeni iş aramasına yardımcı olurum.", "puan": 2},
+      {"secenek": "Hem manevi hem maddi destek veririm.", "puan": 3},
+      {"secenek": "Durumdan rahatsız olup tartışırım.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  },
+  {
+    "id": "Q59",
+    "kategori": "Likert Scale 1–5",
+    "etiketler": ["iletişim", "anlayış"],
+    "puanlama": {"min": 1, "max": 5},
+    "soru": "Partnerinizin sizi dinleme kalitesini değerlendirin (1: Hiç dinlemez – 5: Her zaman dinler)"
+  },
+  {
+    "id": "Q60",
+    "kategori": "Senaryo Bazlı",
+    "etiketler": ["kriz", "aile ilişkileri"],
+    "puanlama": {"düşük": 1, "orta": 3, "yüksek": 5},
+    "soru": "Partnerinizin ailesi size karşı saygısız davrandı. Partnerinizin tepkisi ne olur?",
+    "cevaplar": [
+      {"secenek": "Hiçbir şey yapmaz.", "puan": 1},
+      {"secenek": "Konuyu erteler, sonra konuşur.", "puan": 2},
+      {"secenek": "O an tepki gösterir.", "puan": 3},
+      {"secenek": "Net şekilde sizi savunur.", "puan": 5},
+      {"secenek": "Hiçbiri", "puan": null}
+    ]
+  }
+]
+
+

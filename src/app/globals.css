@@ -3,6 +3,9 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --parliament: #1b2a4a;
+  --soft-gray: #6b7280; /* Platformu gri */
+  --accent-pink: #e85c7a; /* daha yumuşak pembe */
 }
 
 @theme inline {
@@ -22,5 +25,25 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans, ui-sans-serif), system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji';
+}
+
+/* Video section background (image with soft overlay) */
+.video-bg {
+  background-image:
+    linear-gradient(180deg, rgba(255,255,255,0.92) 0%, rgba(255,255,255,0.88) 25%, rgba(255,255,255,0.82) 55%, rgba(255,255,255,0.78) 100%),
+    url('/bg/stars-2.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Hero section background at the very top */
+.hero-bg {
+  background-image:
+    linear-gradient(180deg, rgba(27,42,74,0.72) 0%, rgba(27,42,74,0.66) 40%, rgba(27,42,74,0.6) 100%),
+    url('/bg/stars-2.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }

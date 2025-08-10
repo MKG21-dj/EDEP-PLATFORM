@@ -1,0 +1,9 @@
+#!/bin/sh
+BLOCKED=$(git diff --cached --name-only | grep -E "(^|/)(\.env(\..*)?$|.*secret.*|secrets?\.json$)" || true)
+if [ -n "$BLOCKED" ]; then
+  echo "\n[BLOCKED] Sensitive-looking files staged:" >&2
+  echo "$BLOCKED" >&2
+  echo "Use: git restore --staged <file>" >&2
+  exit 1
+fi
+exit 0

@@ -1,0 +1,244 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Enums
+enum QuestionType {
+  single
+  multi
+  scale
+  text
+}
+
+enum AnalysisStatus {
+  pending
+  processing
+  done
+  failed
+}
+
+enum ConsentType {
+  tos
+  privacy
+}
+
+// Core models
+model User {
+  id         String      @id @default(cuid())
+  email      String?     @unique
+  createdAt  DateTime    @default(now())
+  updatedAt  DateTime    @updatedAt
+
+  // Relations
+  profile    Profile?
+  responses  Response[]
+  auditLogs  AuditLog[]
+  consents   Consent[]
+}
+
+model Profile {
+  userId    String   @id
+  user      User     @relation(fields: [userId], references: [id])
+  displayName String?
+  language    String? // tr, en, ...
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Questionnaire {
+  id        String   @id @default(cuid())
+  code      String
+  version   Int
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+
+  questions Question[]
+  responses Response[]
+
+  @@unique([code, version])
+}
+
+model Question {
+  id              String         @id @default(cuid())
+  questionnaireId String
+  questionnaire   Questionnaire  @relation(fields: [questionnaireId], references: [id])
+  index           Int
+  promptKey       String
+  type            QuestionType
+  options         Json?
+  min             Int?
+  max             Int?
+
+  @@unique([questionnaireId, index])
+  @@index([questionnaireId])
+}
+
+model Response {
+  id              String        @id @default(cuid())
+  userId          String?
+  user            User?         @relation(fields: [userId], references: [id])
+  questionnaireId String
+  questionnaire   Questionnaire  @relation(fields: [questionnaireId], references: [id])
+  answers         Json           // normalized later if needed
+  createdAt       DateTime       @default(now())
+
+  analysisJob     AnalysisJob?
+  analysisReport  AnalysisReport?
+
+  @@index([userId])
+  @@index([questionnaireId])
+  @@index([createdAt])
+}
+
+model AnalysisJob {
+  id         String         @id @default(cuid())
+  responseId String         @unique
+  response   Response       @relation(fields: [responseId], references: [id])
+  status     AnalysisStatus @default(pending)
+  error      String?
+  startedAt  DateTime? 
+  finishedAt DateTime?
+  createdAt  DateTime @default(now())
+}
+
+model AnalysisReport {
+  id         String    @id @default(cuid())
+  responseId String    @unique
+  response   Response  @relation(fields: [responseId], references: [id])
+  summary    Json?
+  html       String?
+  pdfUrl     String?
+  createdAt  DateTime @default(now())
+}
+
+model CohortStats {
+  id        String   @id @default(cuid())
+  cohortKey String
+  period    DateTime // day boundary
+  data      Json
+  createdAt DateTime @default(now())
+
+  @@unique([cohortKey, period])
+  @@index([period])
+}
+
+model I18nKey {
+  id        String   @id @default(cuid())
+  namespace String
+  key       String
+  createdAt DateTime @default(now())
+
+  translations I18nTranslation[]
+
+  @@unique([namespace, key])
+}
+
+model I18nTranslation {
+  id        String  @id @default(cuid())
+  keyId     String
+  key       I18nKey @relation(fields: [keyId], references: [id])
+  language  String
+  value     String
+  createdAt DateTime @default(now())
+
+  @@unique([keyId, language])
+  @@index([language])
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id])
+  action    String
+  meta      Json?
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+  @@index([createdAt])
+}
+
+model Consent {
+  id        String      @id @default(cuid())
+  userId    String
+  user      User        @relation(fields: [userId], references: [id])
+  type      ConsentType
+  version   Int         @default(1)
+  acceptedAt DateTime?
+  createdAt DateTime    @default(now())
+
+  @@index([userId])
+  @@index([type])
+}
+
+// Email logs for observability
+model EmailLog {
+  id        String   @id @default(cuid())
+  userId    String?
+  type      String
+  to        String
+  subject   String
+  status    String   // pending | sent | failed
+  error     String?
+  latencyMs Int?
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+// ----------------------------------------
+// Media & Recommendation (V1 lightweight, V2 extensible)
+// ----------------------------------------
+
+model Video {
+  id          String       @id @default(cuid())
+  provider    String       // youtube | vimeo
+  externalId  String
+  title       String
+  durationSec Int
+  language    String       // e.g., "tr", "en"
+  isActive    Boolean      @default(true)
+  createdAt   DateTime     @default(now())
+
+  videoTopics VideoTopic[]
+
+  @@unique([provider, externalId])
+}
+
+model Topic {
+  id          String          @id @default(cuid())
+  code        String          @unique
+  name        String
+  description String?
+  createdAt   DateTime        @default(now())
+
+  videoTopics        VideoTopic[]
+  prescriptionRules  PrescriptionRule[]
+}
+
+model VideoTopic {
+  videoId String
+  topicId String
+
+  video Video @relation(fields: [videoId], references: [id])
+  topic Topic @relation(fields: [topicId], references: [id])
+
+  @@id([videoId, topicId])
+}
+
+model PrescriptionRule {
+  id             String   @id @default(cuid())
+  topicCode      String
+  topic          Topic    @relation(fields: [topicCode], references: [code])
+  thresholdLte   Int?
+  thresholdGte   Int?
+  priority       Int      @default(0)
+  limitPerReport Int?
+  createdAt      DateTime @default(now())
+
+  @@index([topicCode])
+}

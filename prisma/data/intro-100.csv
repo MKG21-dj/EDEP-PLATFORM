@@ -1,0 +1,101 @@
+index,promptKey,type,options,min,max,required,uiType
+1,questions.intro.q001,single,"Hiçbir şey söylemem, kendi içimde kırılırım.|Hafifçe hatırlatırım, sorun etmem.|Kırıldığımı açıkça söylerim.|Tartışma çıkarırım.|Hiçbiri / Farklı tepki",,,true,radio
+2,questions.intro.q002,scale,,1,5,true,slider
+3,questions.intro.q003,single,Sadakat|Güven|Tutku|Saygı,,,true,radio
+4,questions.intro.q004,single,Umursamam.|Hafifçe sorarım.|Açıkça konuşurum.|Büyük tartışma çıkarırım.|Hiçbiri,,,true,radio
+5,questions.intro.q005,multi,Yüz yüze konuşmak|Mesajlaşmak|Ara vermek|Araya başkasını sokmak|Hiçbiri,,,true,checkbox
+6,questions.intro.q006,scale,,1,7,true,slider
+7,questions.intro.q007,text,,1,5,true,matrix
+8,questions.intro.q008,single,Sorun etmem.|Hafifçe kırılırım.|Açıkça söylerim.|Büyük sorun çıkarırım.|Hiçbiri,,,true,radio
+9,questions.intro.q009,single,Hemen konuşmak|Bir süre beklemek|Yazılı olarak iletmek|Hiçbiri,,,true,radio
+10,questions.intro.q010,scale,,1,5,true,slider
+11,questions.intro.q011,text,,1,5,true,matrix
+12,questions.intro.q012,single,Umursamam.|Kibarca sorarım.|Açıkça konuşurum.|Tartışma çıkarırım.|Hiçbiri,,,true,radio
+13,questions.intro.q013,multi,Sürprizler yapması|Sık sık iltifat etmesi|Daha fazla vakit ayırması|Ortak hobiler edinmesi|Hiçbiri,,,true,checkbox
+14,questions.intro.q014,scale,,1,7,true,slider
+15,questions.intro.q015,single,Konuyu önemsemez.|Dinler ama aktif destek vermez.|Aktif destek verir.|Sorunu çözmek için inisiyatif alır.|Hiçbiri,,,true,radio
+16,questions.intro.q016,text,,1,5,true,matrix
+17,questions.intro.q017,text,Tartışma biçimi|İlgisizlik|Cinsellik|Maddi sorunlar|Ortak zaman geçirme,,,true,open
+18,questions.intro.q018,text,,,,true,open
+19,questions.intro.q019,scale,,1,10,true,slider
+20,questions.intro.q020,single,Ben|Eşim|Kimse|Duruma göre değişir,,,true,radio
+21,questions.intro.q021,text,,1,5,true,matrix
+22,questions.intro.q022,single,Hiçbir şey yapmam.|Kısa bir teselli veririm.|Onu mutlu edecek başka bir şey ayarlarım.|Kendimi tamamen duruma adayarak moral veririm.|Hiçbiri,,,true,radio
+23,questions.intro.q023,single,Maddi konular|Aile ilişkileri|Kariyer hedefleri|Sosyal yaşam|Hiçbiri,,,true,radio
+24,questions.intro.q024,scale,,1,7,true,slider
+25,questions.intro.q025,single,Normal karşılarım.|Nazikçe sorular sorarım.|Rahatsızlığımı belli ederim.|Kesinlikle kabul etmem.|Hiçbiri,,,true,radio
+26,questions.intro.q026,text,,1,5,true,matrix
+27,questions.intro.q027,multi,İletişim|Maddi konular|Romantizm|Aile ilişkileri|Ortak hobiler|Hiçbiri,,,true,checkbox
+28,questions.intro.q028,single,Kabul ederim.|Kibarca fikrimi belirtirim.|Karara itiraz ederim.|Kesinlikle kabul etmem.|Hiçbiri,,,true,radio
+29,questions.intro.q029,scale,,1,5,true,slider
+30,questions.intro.q030,single,Normal karşılarım.|Nazikçe hayal kırıklığımı belirtirim.|Açıkça konuşurum.|Büyük bir tartışma çıkarırım.|Hiçbiri,,,true,radio
+31,questions.intro.q031,text,,1,5,true,matrix
+32,questions.intro.q032,single,Önemsemem.|Nazikçe sorarım.|Rahatsızlığımı dile getiririm.|Kesinlikle kabul etmem.|Hiçbiri,,,true,radio
+33,questions.intro.q033,single,"Ben geri adım atarım|Partnerim geri adım atar|Orta noktada buluşuruz|Konu kapanmaz, sürer|Hiçbiri",,,true,radio
+34,questions.intro.q034,scale,,1,7,true,slider
+35,questions.intro.q035,single,Konuyu açmam.|Kısa bir teselli veririm.|Açıkça destek olurum.|Onu motive edecek özel bir şey yaparım.|Hiçbiri,,,true,radio
+36,questions.intro.q036,text,,1,5,true,matrix
+37,questions.intro.q037,multi,Film/dizi izlemek|Dışarıda yemek|Seyahat|Spor yapmak|Evde sohbet|Hiçbiri,,,true,checkbox
+38,questions.intro.q038,single,Kabul ederim.|Nazikçe hayal kırıklığımı söylerim.|Bunu sorun ederim.|Kesinlikle kabul etmem.|Hiçbiri,,,true,radio
+39,questions.intro.q039,scale,,1,5,true,slider
+40,questions.intro.q040,single,Üzerinde durmam.|Nazikçe sorarım.|Açıkça rahatsızlığımı dile getiririm.|Bunu ciddi bir sorun haline getiririm.|Hiçbiri,,,true,radio
+41,questions.intro.q041,text,,1,5,true,matrix
+42,questions.intro.q042,single,"Üzerinde durmam, sakinleşmesini beklerim.|Ardından konuşmak için peşinden giderim.|O an geri çağırıp konuşmak isterim.|Bunu kabul etmem, ciddi tepki gösteririm.|Hiçbiri",,,true,radio
+43,questions.intro.q043,single,Ben|Partnerim|Birlikte|Duruma göre değişir|Hiçbiri,,,true,radio
+44,questions.intro.q044,scale,,1,7,true,slider
+45,questions.intro.q045,single,"Sorun etmem.|Duruma gözlemlerimle yaklaşırım.|Açıkça rahatsız olduğumu belirtirim.|Bunu kabul etmem, net tavır koyarım.|Hiçbiri",,,true,radio
+46,questions.intro.q046,text,,1,5,true,matrix
+47,questions.intro.q047,multi,Konuşarak çözmek|Mesaj atmak|Zaman tanımak|Küçük jestler yapmak|Özür dilemek|Hiçbiri,,,true,checkbox
+48,questions.intro.q048,single,Duruma uyum sağlarım.|Maddi olarak destek olmaya çalışırım.|Hem maddi hem manevi destek veririm.|Tüm planlarımızı onun ihtiyaçlarına göre değiştiririm.|Hiçbiri,,,true,radio
+49,questions.intro.q049,scale,,1,5,true,slider
+50,questions.intro.q050,single,Önemsemem.|Kibarca üzüldüğümü söylerim.|Bunu bir sorun olarak görürüm.|Çok ciddi tepki gösteririm.|Hiçbiri,,,true,radio
+51,questions.intro.q051,text,,1,5,true,matrix
+52,questions.intro.q052,single,Önemsemem.|Sonradan konuşurum.|Rahatsızlığımı net dile getiririm.|Bunu ciddi bir problem olarak görürüm.|Hiçbiri,,,true,radio
+53,questions.intro.q053,single,Evde sakin bir ortamda|Yemek sırasında|Dışarıda yürürken|Seyahat sırasında|Hiçbiri,,,true,radio
+54,questions.intro.q054,scale,,1,7,true,slider
+55,questions.intro.q055,single,"Sorun etmem.|Durumu anlamaya çalışırım.|Rahatsız olduğumu söylerim.|Bunu kabul etmem, net tavır koyarım.|Hiçbiri",,,true,radio
+56,questions.intro.q056,text,,1,5,true,matrix
+57,questions.intro.q057,multi,Film/dizi izlemek|Yürüyüş yapmak|Yemek yapmak|Spor yapmak|Arkadaşlarla buluşmak|Hiçbiri,,,true,checkbox
+58,questions.intro.q058,single,Sabırla destek olurum.|Yeni iş aramasına yardımcı olurum.|Hem manevi hem maddi destek veririm.|Durumdan rahatsız olup tartışırım.|Hiçbiri,,,true,radio
+59,questions.intro.q059,scale,,1,5,true,slider
+60,questions.intro.q060,single,"Hiçbir şey yapmaz.|Konuyu erteler, sonra konuşur.|O an tepki gösterir.|Net şekilde sizi savunur.|Hiçbiri",,,true,radio
+61,questions.intro.q061,text,,1,5,true,matrix
+62,questions.intro.q062,single,Fazla ilgilenmez.|Geçmiş olsun der ama normal devam eder.|İhtiyacınız olan desteği verir.|Sürekli yanınızda olur ve ilgilenir.|Hiçbiri,,,true,radio
+63,questions.intro.q063,single,Tamamen ben alırım.|Tamamen partnerim alır.|Beraber alırız.|Duruma göre değişir.|Hiçbiri,,,true,radio
+64,questions.intro.q064,scale,,1,7,true,slider
+65,questions.intro.q065,single,Önemsemem.|Neden yaptığını sorarım.|Beni rahatsız ettiğini söylerim.|Güven krizine girerim.|Hiçbiri,,,true,radio
+66,questions.intro.q066,text,,1,5,true,matrix
+67,questions.intro.q067,multi,Spor yapmak|Sanatsal etkinliklere gitmek|Doğa yürüyüşü|Evde vakit geçirmek|Arkadaşlarla buluşmak|Hiçbiri,,,true,checkbox
+68,questions.intro.q068,single,"Hiç sorun etmem.|Nedenini öğrenmeye çalışırım.|Durumu konuşur, çözüm ararım.|Bunu ciddi bir güven sorunu olarak görürüm.|Hiçbiri",,,true,radio
+69,questions.intro.q069,scale,,1,5,true,slider
+70,questions.intro.q070,single,Sorun etmem.|Durumu konuşurum.|Denge kurulmasını isterim.|Bu duruma sert tepki gösteririm.|Hiçbiri,,,true,radio
+71,questions.intro.q071,text,,1,5,true,matrix
+72,questions.intro.q072,single,Umursamam.|Hafifçe ima ederim.|Açıkça konuşurum.|Kıskançlık krizine girerim.|Hiçbiri,,,true,radio
+73,questions.intro.q073,single,Tamamen aynı fikirdeyiz.|Genelde aynı fikirdeyiz.|Bazen uyuşuyoruz.|Çoğunlukla farklı düşünüyoruz.|Hiçbiri,,,true,radio
+74,questions.intro.q074,scale,,1,7,true,slider
+75,questions.intro.q075,single,"Hiç sorun etmem, destek olurum.|Durumu kabullenirim ama konuşuruz.|Geçici bir çözüm ararım.|Beni zor durumda bıraktığını düşünürüm.|Hiçbiri",,,true,radio
+76,questions.intro.q076,text,,1,5,true,matrix
+77,questions.intro.q077,multi,Para|Aile ilişkileri|Kıskançlık|Zaman yönetimi|Farklı ilgi alanları|Hiçbiri,,,true,checkbox
+78,questions.intro.q078,single,Kendi hayatıyla meşgul olur.|Kısmen ilgilenir.|Yanımda olur ama sınırlı destek verir.|Tüm gücüyle destek olur.|Hiçbiri,,,true,radio
+79,questions.intro.q079,scale,,1,5,true,slider
+80,questions.intro.q080,single,Önemsemem.|Hafifçe belirtirim.|Bunu konuşmamız gerektiğini söylerim.|Ciddi şekilde tepki gösteririm.|Hiçbiri,,,true,radio
+81,questions.intro.q081,text,,1,5,true,matrix
+82,questions.intro.q082,single,Görmezden gelirim.|Uygun bir zamanda rahatsızlığımı söylerim.|Sınırlarımızı net konuşuruz.|Bunu ciddi güven ihlali sayarım.|Hiçbiri,,,true,radio
+83,questions.intro.q083,single,Saatler içinde barışırız|Bir-iki gün sürer|Haftayı bulur|Uzun süre konuşmayız|Hiçbiri,,,true,radio
+84,questions.intro.q084,scale,,1,7,true,slider
+85,questions.intro.q085,single,Normal karşılarım.|Sebebini sorarım.|Kuralları yeniden konuşuruz.|Ciddi kriz sayarım.|Hiçbiri,,,true,radio
+86,questions.intro.q086,text,,1,5,true,matrix
+87,questions.intro.q087,multi,Sözünde durması|Şeffaf olması (telefon/planlar)|Zor anda yanında olması|Duygularını açıkça paylaşması|Hatalıysa özür dilemesi|Hiçbiri,,,true,checkbox
+88,questions.intro.q088,single,"Beklerim, geçmesini umarım.|Uygun zamanda konuşma talep ederim.|Sınır koyar ve bu davranışı kabul etmediğimi söylerim.|İlişkiyi bitirme seçeneğini masaya koyarım.|Hiçbiri",,,true,radio
+89,questions.intro.q089,scale,,1,5,true,slider
+90,questions.intro.q090,single,"Kabul eder, uyum sağlarım.|Artı-eksi konuşur ortak yol ararım.|Kendi gerekçelerimi güçlü biçimde savunurum.|Kesin reddeder, kriz çıkarırım.|Hiçbiri",,,true,radio
+91,questions.intro.q091,text,,1,5,true,matrix
+92,questions.intro.q092,single,"Üzerinde durmam, herkesin kapasitesi farklıdır.|Beklentimi kibarca ifade ederim.|Bu konuyu ciddi şekilde konuşuruz.|Bunu ilişkinin bitiş sinyali olarak görürüm.|Hiçbiri",,,true,radio
+93,questions.intro.q093,single,En üstte|Ailesi/çocuklarından sonra|İşinden sonra|Arkadaşlarından sonra|Hiçbiri,,,true,radio
+94,questions.intro.q094,scale,,1,7,true,slider
+95,questions.intro.q095,single,"Normal karşılarım.|Durumu sorar, açıklamasını dinlerim.|Rahatsızlığımı net dile getiririm.|Bunu ciddi bir ihanet olarak görürüm.|Hiçbiri",,,true,radio
+96,questions.intro.q096,text,,1,5,true,matrix
+97,questions.intro.q097,multi,Beraber yemek yapmak|Seyahat etmek|Hobiler paylaşmak|Günlük sohbetler|Romantik jestler|Hiçbiri,,,true,checkbox
+98,questions.intro.q098,single,"Kabul ederim, fikir değiştirebilirim.|Artı-eksi konuşuruz.|Kesin fikrimi korurum.|Bu ayrılık sebebi olur.|Hiçbiri",,,true,radio
+99,questions.intro.q099,scale,,1,5,true,slider
+100,questions.intro.q100,single,Hiç sorun etmem.|Kibarca hatırlatırım.|Üzüldüğümü söylerim.|Bunu önemsemediğinin göstergesi sayarım.|Hiçbiri,,,true,radio
